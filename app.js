@@ -4,7 +4,7 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const names = `${INVITE.groom} و${INVITE.bride}`;
 
 document.title = `دعوة زفاف ${names}`;
-document.querySelector('meta[name=description]').content = `دعوة زفاف ${names}، ${INVITE.dateText}، ${INVITE.venue}`;
+document.querySelector('meta[name=description]').content = `دعوة زفاف ${names}، ${INVITE.dateText}، ${INVITE.venue}، ${INVITE.hall}`;
 document.querySelectorAll('[data-k]').forEach(e => { e.textContent = INVITE[e.dataset.k]; });
 document.querySelectorAll('[data-alt=names]').forEach(e => { e.alt = names; });
 $('map').href = INVITE.mapUrl;

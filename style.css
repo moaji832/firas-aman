@@ -73,8 +73,11 @@ h2{font:400 clamp(27px,calc(8.200*var(--u)),46px)/2.100 var(--display)}
 .date{font:400 calc(4.100*var(--u))/1.750 var(--text);color:#6f3f18}
 .date span:empty,.when span:empty{display:none}
 .petals{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.scroll-hint{position:absolute;bottom:calc(calc(20*var(--u)) + 10px);left:50%;width:12px;height:12px;margin-left:-6px;border:solid #8a5a1e;border-width:0 1.500px 1.500px 0;transform:rotate(45deg);opacity:0}
-.open .scroll-hint{opacity:.9;transition:opacity 1s 3.200s;animation:nudge 2.200s ease-in-out 3.200s infinite}
+.scroll-hint{position:absolute;bottom:calc(calc(19*var(--u)) + 8px);left:0;right:0;text-align:center;color:#7a4a17;opacity:0;pointer-events:none}
+.scroll-hint span{display:block;font:700 clamp(15px,calc(4.300*var(--u)),23px)/1.500 var(--text)}
+.scroll-hint i{display:block;width:12px;height:12px;margin:0 auto;border:solid #8a5a1e;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.open .scroll-hint{opacity:1;transition:opacity 1s 3.200s}
+.open .scroll-hint i{animation:nudge 2.200s ease-in-out 3.200s infinite}
 
 /* ── المخمل ── */
 .velvet{position:relative;text-align:center;background:var(--wine)}
@@ -132,6 +135,7 @@ h2,.pair,.venue,.bless{word-spacing:.14em}
 .small.chand img{position:absolute;bottom:0;left:0}
 .ivory h2{color:var(--ink);margin-top:calc(2.500*var(--u))}
 .venue{font:400 clamp(30px,calc(9.400*var(--u)),54px)/2 var(--display);color:var(--bronze);margin-top:calc(2*var(--u))}
+.room-name{font-size:clamp(24px,calc(7.200*var(--u)),42px);line-height:1.900;color:var(--ink);margin-top:calc(-1.500*var(--u))}
 .addr{font-size:clamp(18px,calc(5.200*var(--u)),29px)}
 .btn{display:inline-flex;align-items:center;gap:9px;margin-top:calc(6*var(--u));min-height:48px;padding:6px 26px 8px;border-radius:99px;color:#fbecc9;background:linear-gradient(#6b0c24,#43051a);box-shadow:inset 0 0 0 1px #d9a94f,inset 0 0 0 4px #4a061a,inset 0 0 0 5px #d9a94f55,0 10px 22px #4d071738;text-decoration:none;font-size:clamp(17px,calc(4.700*var(--u)),23px);transition:filter .2s,transform .2s}
 .btn:hover{filter:brightness(1.200)}.btn:active{transform:scale(.98)}

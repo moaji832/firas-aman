@@ -8,7 +8,15 @@
 <title>دعوة زفاف فراس وأمان</title>
 <meta name="robots" content="noindex">
 <meta property="og:title" content="دعوة زفاف فراس وأمان">
-<meta property="og:description" content="الأربعاء ٣٠ كانون الأول ٢٠٢٦، الساعة السابعة مساءً، صالة البهية">
+<meta property="og:description" content="الأربعاء ٣٠ كانون الأول ٢٠٢٦، الساعة السابعة مساءً، صالة البهية، صالة الياسمين">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://moaji832.github.io/firas-aman/">
+<meta property="og:image" content="https://moaji832.github.io/firas-aman/assets/v2/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="دعوة زفاف فراس وأمان">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preload" as="image" href="assets/v2/cover.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,6 +35,7 @@ const INVITE = {
   timeText: 'الساعة السابعة مساءً',
   dateISO: '2026-12-30T19:00:00+03:00',      // العد التنازلي، بتوقيت دمشق
   venue: 'صالة البهية',
+  hall: 'صالة الياسمين',
   address: 'كفرسوسة',
   mapUrl: 'https://www.google.com/maps/place/%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%A9+%D8%A7%D9%84%D8%A8%D9%87%D9%8A%D8%A9%E2%80%AD/@33.4990625,36.282233,20.75z/data=!4m6!3m5!1s0x1518e0bed605aabf:0xaca3bb1e39ba5307!8m2!3d33.4989551!4d36.2820321!16s%2Fg%2F1vnrhcz8!18m1!1e1'
 };
@@ -50,7 +59,7 @@ const INVITE = {
         <p class="date"><span data-k="dateText"></span><span data-k="timeText"></span></p>
       </div>
     </div>
-    <div class="scroll-hint" aria-hidden="true"></div>
+    <div class="scroll-hint" aria-hidden="true"><span>مرّر للأسفل</span><i></i></div>
   </section>
 
   <div class="velvet long curved">
@@ -98,6 +107,7 @@ const INVITE = {
       <h2>مكان الحفل</h2>
       <img class="orn" src="assets/v2/divider.webp" alt="" loading="lazy">
       <p class="venue" data-k="venue"></p>
+      <p class="venue room-name" data-k="hall"></p>
       <p class="addr" data-k="address"></p>
       <a class="btn" id="map" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s7-6.4 7-11.7A7 7 0 0 0 5 9.800c0 5.300 7 11.700 7 11.700z"/><circle cx="12" cy="9.700" r="2.600"/></svg>
