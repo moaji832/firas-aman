@@ -23,6 +23,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Gulzar&display=swap">
 <!-- الهمزة الواضحة بالعناوين: حرف «أ» وحده من خط تاني -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&text=%D8%A3&display=swap">
+<!-- خط أسماء الأهل والعروسين ببطاقة الدعوة: فيه حروف هالأسماء بس. إذا تغيّر اسم، لازم تنضاف حروفه هون -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@500&text=%20%D8%A3%D8%A7%D8%A8%D8%AC%D8%AF%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%84%D9%85%D9%86%D9%88%D9%8A&display=swap">
 <link rel="stylesheet" href="style.css">
 
 <!-- ═══════ كل معلومات الدعوة هون، غيّرها وبتتغير بالصفحة كلها ═══════ -->
@@ -30,7 +32,12 @@
 const INVITE = {
   groom: 'فراس',
   bride: 'أمان',
-  hosts: 'أهل العروسين',
+  groomTitle: 'المهندس',
+  brideTitle: 'الدكتورة',
+  groomFatherTitle: 'القاضي',
+  groomFather: 'عدنان الشربجي',
+  brideFatherTitle: 'السيد',
+  brideFather: 'عمر عاجي',
   dateText: 'الأربعاء ٣٠ كانون الأول ٢٠٢٦',
   timeText: 'الساعة السابعة مساءً',
   dateISO: '2026-12-30T19:00:00+03:00',      // العد التنازلي، بتوقيت دمشق
@@ -82,8 +89,10 @@ const INVITE = {
       <div class="card-in">
         <h2>أهلاً وسهلاً</h2>
         <img class="orn" src="assets/v2/divider.webp" alt="">
-        <p>بعون الله وتوفيقه<br>يتشرّف <span data-k="hosts"></span><br>بدعوتكم لحضور حفل زفاف</p>
-        <p class="pair"><span data-k="groom"></span> <small>و</small> <span data-k="bride"></span></p>
+        <p>بعون الله وتوفيقه يتشرّف</p>
+        <div class="duo"><p><small data-k="groomFatherTitle"></small><b data-k="groomFather"></b></p><i>و</i><p><small data-k="brideFatherTitle"></small><b data-k="brideFather"></b></p></div>
+        <p>بدعوتكم لحضور حفل زفاف</p>
+        <div class="duo big"><p><small data-k="groomTitle"></small><b data-k="groom"></b></p><i>و</i><p><small data-k="brideTitle"></small><b data-k="bride"></b></p></div>
         <p class="when"><span data-k="dateText"></span><span data-k="timeText"></span></p>
       </div>
     </div>

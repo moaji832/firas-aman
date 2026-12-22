@@ -10,7 +10,7 @@ document.querySelectorAll('[data-alt=names]').forEach(e => { e.alt = names; });
 $('map').href = INVITE.mapUrl;
 
 /* همزة واضحة: حرف «أ» بأول الكلمة بالعناوين بينكتب بخط همزته صريحة */
-document.querySelectorAll('h2, .pair span, .venue, .bless').forEach(e => [...e.childNodes].forEach(n => {
+document.querySelectorAll('h2, .venue, .bless').forEach(e => [...e.childNodes].forEach(n => {
   if (n.nodeType !== 3 || !n.data.includes('أ')) return;
   n.replaceWith(...n.data.split(/((?<![\u0620-\u064a])أ)/).filter(Boolean).map(t => t === 'أ' ? Object.assign(document.createElement('span'), { className: 'hz', textContent: t }) : t));
 }));
