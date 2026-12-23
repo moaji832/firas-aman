@@ -94,7 +94,7 @@ function petals(cv) {
     g.setTransform(k, 0, 0, k, 0, 0); g.clearRect(0, 0, w, h);
     for (const d of D) {
       d.y -= d.v * dt; if (d.y < 0) { d.y = 1; d.x = R(); }
-      g.globalAlpha = .25 + .55 * Math.abs(Math.sin(t * .9 + d.f)); g.fillStyle = '#e9b95c';
+      g.globalAlpha = .25 + .55 * Math.abs(Math.sin(t * .9 + d.f)); g.fillStyle = '#c2b08a';
       g.beginPath(); g.arc((d.x + .02 * Math.sin(t * .5 + d.f)) * w, d.y * h, d.r, 0, 6.3); g.fill();
     }
     if (sprite.complete && sprite.naturalWidth) for (const p of P) {

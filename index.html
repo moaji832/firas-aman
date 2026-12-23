@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#3a0411">
+<meta name="theme-color" content="#f1ece0">
 <meta name="description" content="دعوة زفاف">
 <title>دعوة زفاف فراس وأمان</title>
 <meta name="robots" content="noindex">
@@ -18,6 +18,7 @@
 <meta property="og:image:alt" content="دعوة زفاف فراس وأمان">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" as="image" href="assets/v2/cover.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="assets/v2/mono.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Gulzar&display=swap">
@@ -34,9 +35,9 @@ const INVITE = {
   bride: 'أمان',
   groomTitle: 'المهندس',
   brideTitle: 'الدكتورة',
-  groomFatherTitle: 'القاضي',
+  groomFatherTitle: 'عائلة القاضي',
   groomFather: 'عدنان الشربجي',
-  brideFatherTitle: 'السيد',
+  brideFatherTitle: 'عائلة السيد',
   brideFather: 'عمر عاجي',
   dateText: 'الأربعاء ٣٠ كانون الأول ٢٠٢٦',
   timeText: 'الساعة السابعة مساءً',
@@ -60,10 +61,7 @@ const INVITE = {
       <div class="fill curtain right"><img class="fill" src="assets/v2/drape.webp" alt=""></div>
       <canvas class="petals" data-petals="9" data-dust="26" aria-hidden="true"></canvas>
       <div class="title">
-        <p class="basmala">بسم الله الرحمن الرحيم</p>
         <h1 class="gold-names"><img src="assets/v2/names.webp" data-alt="names" alt=""><span class="shine" aria-hidden="true"></span></h1>
-        <img class="orn" src="assets/v2/divider.webp" alt="">
-        <p class="date"><span data-k="dateText"></span><span data-k="timeText"></span></p>
       </div>
     </div>
     <div class="scroll-hint" aria-hidden="true"><span>مرّر للأسفل</span><i></i></div>
@@ -138,7 +136,7 @@ const INVITE = {
       <img class="fill" src="assets/v2/cover.jpg" alt="">
       <video class="fill" id="film" src="assets/v2/open.mp4" muted playsinline preload="auto" aria-hidden="true"></video>
       <div class="cover-text">
-        <p class="ask">دعوة زفاف</p>
+        <img class="mono" src="assets/v2/mono.webp" alt="F &amp; A">
         <p class="tap">اضغط لفتح الدعوة</p>
       </div>
       <button class="opener" id="open" aria-label="بسم الله الرحمن الرحيم، افتح الدعوة"></button>
